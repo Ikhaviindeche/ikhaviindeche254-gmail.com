@@ -38,7 +38,7 @@ fun HomeScreen(
             // FirebaseAuth.getInstance().signOut() // This logic should ideally be in a ViewModel or passed in
             onLogout()
         }) {
-            Text("Logout")
+            Text("Login")
         }
     }
 }
