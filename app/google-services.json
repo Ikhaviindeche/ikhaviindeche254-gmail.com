@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "776335217210",
+    "project_id": "authenticationsystemjc",
+    "storage_bucket": "authenticationsystemjc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:776335217210:android:c0a066e2d2f0fd251cdb03",
+        "android_client_info": {
+          "package_name": "com.example.authenticationsysetmjs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfUA4vzhUHHpXDu55gMy35vQR_PfI4zsA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:776335217210:android:f3e5595eade984421cdb03",
+        "android_client_info": {
+          "package_name": "com.example.firstapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfUA4vzhUHHpXDu55gMy35vQR_PfI4zsA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
